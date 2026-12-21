@@ -1,0 +1,24 @@
+name: Proposer une tournure
+description: Partager une expression à repérer ou un cas où la version longue fonctionne mieux.
+body:
+  - type: markdown
+    attributes:
+      value: Cette suggestion sera publique. Utilise un exemple inventé ou anonymisé et retire les informations confidentielles.
+  - type: textarea
+    id: exemple
+    attributes:
+      label: Quelle phrase as-tu remarquée?
+      placeholder: « Il convient de souligner que les inscriptions se terminent vendredi. »
+    validations:
+      required: true
+  - type: textarea
+    id: contexte
+    attributes:
+      label: Dans quel contexte la modifierais-tu ou la garderais-tu?
+      placeholder: Dans un mail de rappel, je cherche surtout la date limite.
+  - type: textarea
+    id: reformulation
+    attributes:
+      label: Comment la formulerais-tu?
+      description: Tu peux laisser cette partie vide si tu souhaites seulement signaler une tournure.
+      placeholder: « Les inscriptions se terminent vendredi. »

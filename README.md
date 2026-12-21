@@ -1,6 +1,6 @@
 # Écrire en français sans les tics de l’IA
 
-Une skill pour Claude et Codex qui aide à aller au fait dans un post LinkedIn, un mail ou un compte rendu.
+Une skill de relecture en français pour repérer les formules creuses et aller au fait dans un post LinkedIn, un mail ou un compte rendu.
 
 **Avant**
 
@@ -14,9 +14,11 @@ La demande, le délai et la raison tiennent dans la même phrase. Le vouvoiement
 
 ## L’essayer
 
-[Télécharger pour Claude](https://github.com/aminab4/ecriture-sans-signes-ia/releases/latest/download/ecriture-sans-signes-ia-claude.zip) · [Télécharger pour Codex](https://github.com/aminab4/ecriture-sans-signes-ia/releases/latest/download/ecriture-sans-signes-ia-codex.zip) · [Lire la skill](./plugins/ecriture-sans-signes-ia/skills/ecriture-sans-signes-ia/SKILL.md)
+Choisis ton outil pour voir les étapes.
 
-Après installation, colle ton brouillon à la suite d’une de ces demandes.
+[ChatGPT](#chatgpt) · [Claude](#claude) · [Codex](#codex) · [Lire les consignes](./plugins/ecriture-sans-signes-ia/skills/ecriture-sans-signes-ia/SKILL.md) · [Proposer une tournure](#proposer-une-tournure)
+
+Colle ensuite ton brouillon à la suite d’une de ces demandes.
 
 > Où commence vraiment mon post? Montre-moi les passages que tu couperais et explique pourquoi. Laisse le reste tel quel.
 
@@ -38,6 +40,21 @@ Un petit mot peut donner le ton de toute une phrase. Une anecdote peut expliquer
 
 ## Installation
 
+### ChatGPT
+
+**Avec un projet, sans télécharger de fichier**
+
+1. Ouvre [les consignes](./plugins/ecriture-sans-signes-ia/skills/ecriture-sans-signes-ia/SKILL.md). Copie le texte depuis le titre « Écriture sans signes d’IA » jusqu’à la fin, en laissant de côté les champs `name` et `description`.
+2. Sur [ChatGPT](https://chatgpt.com/), clique sur **+** à côté de **Projets** et crée un projet « Relecture en français ».
+3. Dans le projet, ouvre **⋯ → Paramètres du projet**. Colle le texte dans **Instructions** et enregistre.
+4. Ouvre une conversation dans ce projet et colle ton brouillon. Ces consignes s’appliquent uniquement aux conversations du projet.
+
+Pour un essai ponctuel, tu peux aussi coller les consignes et ton brouillon dans un seul message. [Guide des projets ChatGPT](https://help.openai.com/fr-fr/articles/10169521-projects-in-chatgpt).
+
+**Si ton compte propose l’import de compétences**
+
+Télécharge [la skill seule](https://github.com/aminab4/ecriture-sans-signes-ia/releases/latest/download/ecriture-sans-signes-ia.zip). Dans ChatGPT, ouvre **Plugins → Compétences → Ajouter → Importer depuis votre ordinateur**. Choisis le ZIP si le sélecteur accepte les archives. S’il demande un fichier Markdown, décompresse le ZIP et sélectionne `SKILL.md`. L’accès dépend de ton compte et des réglages de ton espace de travail. [Guide des compétences ChatGPT](https://help.openai.com/fr-fr/articles/20001066-skills-in-chatgpt).
+
 ### Claude
 
 1. Garde le [ZIP du plugin Claude](https://github.com/aminab4/ecriture-sans-signes-ia/releases/latest/download/ecriture-sans-signes-ia-claude.zip) compressé.
@@ -48,26 +65,47 @@ Un seul des deux fichiers suffit. [Consulter le guide de Claude](https://support
 
 ### Codex
 
-Avec la ligne de commande Codex, tu peux installer le plugin directement depuis ce dépôt.
+**Depuis GitHub, sans ZIP**
 
-```sh
+1. Sur Windows, ouvre le menu Démarrer, recherche **PowerShell** et ouvre-le. Si tu travailles dans VS Code, tu peux aussi utiliser **Terminal → Nouveau terminal**. Sur macOS ou Linux, ouvre le Terminal.
+2. Tape `codex --version` et appuie sur Entrée. Si la commande est introuvable, suis le [guide d’installation de Codex CLI](https://learn.chatgpt.com/docs/codex/cli), puis rouvre le terminal.
+3. Dans ce même terminal, colle les commandes suivantes une par une. Appuie sur Entrée après chaque ligne et attends que la première commande se termine avant de lancer la seconde. Tu peux partir de n’importe quel dossier.
+
+```powershell
 codex plugin marketplace add aminab4/ecriture-sans-signes-ia
 codex plugin add ecriture-sans-signes-ia@ecriture-fr
 ```
 
-Si tu préfères utiliser le [ZIP Codex](https://github.com/aminab4/ecriture-sans-signes-ia/releases/latest/download/ecriture-sans-signes-ia-codex.zip), décompresse-le dans un dossier que tu garderas. Ouvre un terminal dans le dossier contenant `.agents` et `plugins`, puis lance ces deux commandes à la place.
+La première commande ajoute le catalogue. La seconde installe le plugin. Pour vérifier l’installation, lance `codex plugin list --marketplace ecriture-fr --json`. Tu dois voir `"installed": true` et `"enabled": true`.
 
-```sh
+Ouvre ensuite une **nouvelle conversation dans Codex** et essaie ce message.
+
+> Utilise la skill ecriture-sans-signes-ia pour raccourcir ce mail en gardant le vouvoiement. « Je me permets de vous contacter afin de vous demander s’il vous serait possible de confirmer la date de livraison. »
+
+<details>
+<summary>Autre méthode si tu as déjà téléchargé le ZIP Codex</summary>
+
+Utilise cette méthode uniquement si tu préfères installer la copie locale. Décompresse le [ZIP Codex](https://github.com/aminab4/ecriture-sans-signes-ia/releases/latest/download/ecriture-sans-signes-ia-codex.zip) dans un dossier que tu garderas. Ouvre le dossier contenant `.agents` et `plugins`. Sur Windows, clique dans la barre d’adresse de l’Explorateur, tape `powershell` et appuie sur Entrée.
+
+Lance les deux commandes ci-dessous dans le terminal. Le point à la fin de la première ligne désigne le dossier ouvert.
+
+```powershell
 codex plugin marketplace add .
 codex plugin add ecriture-sans-signes-ia@ecriture-fr
 ```
 
-Dans une nouvelle conversation, demande à Codex d’utiliser la skill `ecriture-sans-signes-ia` pour relire ton texte. [Consulter la documentation des plugins](https://developers.openai.com/plugins/build/plugins).
+</details>
+
+[Documentation des plugins Codex](https://developers.openai.com/plugins/build/plugins)
+
+## Proposer une tournure
+
+Tu remarques une expression qui revient souvent dans tes brouillons en français? [Propose-la sur GitHub](https://github.com/aminab4/ecriture-sans-signes-ia/issues/new?template=tournure.yml). Un exemple inventé ou anonymisé suffit. Tu peux aussi proposer une reformulation ou expliquer dans quel contexte tu garderais la phrase d’origine.
+
+Les [suggestions](https://github.com/aminab4/ecriture-sans-signes-ia/issues) sont publiques. Pense à retirer les noms et les informations confidentielles.
 
 ## Origine du projet
 
 J’ai commencé avec la [page d’aide de Wikipédia en français](https://fr.wikipedia.org/wiki/Aide:Identifier_l%27usage_d%27une_IA_g%C3%A9n%C3%A9rative) et le [guide anglophone](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), rédigés par les contributeurs de Wikipédia. J’y ai ajouté mes propres observations sur les brouillons en français, notamment sur les débuts de phrase, les deux-points et la ponctuation.
 
 La skill ne détermine jamais qui a écrit un texte. Elle peut proposer de couper une généralité. Seule la personne qui écrit peut raconter ce qui lui est arrivé.
-
-Si tu as un exemple où la version longue fonctionne mieux, ouvre une [discussion dans les issues](https://github.com/aminab4/ecriture-sans-signes-ia/issues) avec un extrait anonymisé et la raison pour laquelle tu le garderais.
