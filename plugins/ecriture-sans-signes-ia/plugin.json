@@ -1,0 +1,22 @@
+{
+  "name": "ecriture-sans-signes-ia",
+  "version": "1.1.0",
+  "description": "Alléger les textes en français et aller au fait sans perdre le ton du brouillon.",
+  "author": { "name": "aminab4" },
+  "homepage": "https://github.com/aminab4/ecriture-sans-signes-ia",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Écriture sans signes d’IA",
+        "shortDescription": "Relire et alléger un texte en français",
+        "longDescription": "Repère les formules creuses et propose des coupes pour les posts, les mails et les comptes rendus en respectant les faits et le ton de la personne.",
+        "developerName": "aminab4",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Montre-moi où mon post commence vraiment et ce que je pourrais couper.",
+          "Raccourcis ce mail en gardant mon ton et les échéances."
+        ]
+      }
+    }
+  }
+}
