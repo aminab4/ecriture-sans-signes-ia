@@ -1,6 +1,6 @@
 ---
 name: ecriture-sans-signes-ia
-description: Rédiger, relire ou alléger un texte en français quand la personne veut aller au fait, réduire les tournures qui « sonnent IA » ou repérer les mots de remplissage. Utile pour les posts LinkedIn, les légendes, les mails, les articles et les comptes rendus. Préserver les faits et la voix de la personne.
+description: Rédiger, relire ou alléger un texte en français quand la personne veut aller au fait, éviter les deux-points explicatifs ou repérer les mots de remplissage et les tournures qui « sonnent IA ». Utile pour les posts LinkedIn, les légendes, les mails, les lettres de motivation, les articles et les comptes rendus. Préserver les faits et la voix de la personne.
 ---
 
 # Écriture sans signes d’IA
@@ -21,11 +21,17 @@ Pour une réécriture, conserve les faits, le registre, les réserves et le poin
 
 ## Relier les idées avec des mots courants
 
-Évite les deux-points au milieu d’un paragraphe pour introduire une explication. Cherche le lien réel entre les idées. Emploie « parce que » ou « car » pour une cause, « donc » pour une conséquence, « mais » pour une opposition, « puis » pour une suite. Si le lien est déjà clair, deux phrases suffisent.
+Dans le texte courant, n’utilise pas de deux-points pour annoncer une explication, une précision, un exemple ou une énumération. Intègre la suite à la phrase. Si le début sert seulement à annoncer ce qui suit, commence directement par l’idée.
 
-Par exemple, pour expliquer un report, écris « On reporte la réunion parce que les chiffres ne sont pas prêts. » Si la cause reste incertaine, garde cette incertitude. La succession de deux événements ne prouve aucun lien de cause à effet.
+Dans une lettre, tu peux remplacer « Votre offre décrit ce que j’aime faire : repérer une tâche lente ou répétitive et l’automatiser. » par « J’aime repérer les tâches qui prennent du temps ou qui se répètent, puis les automatiser. »
 
-Ne remplace pas chaque signe par le même connecteur. Évite les successions de « de plus », « par ailleurs » et « en outre ». Préserve les horaires, les adresses web, les extraits de code et les citations exactes.
+Choisis les mots selon le sens du passage.
+
+- Relie deux actions avec « et » ou marque leur ordre avec « puis ». Pour préciser un moyen, écris par exemple « Je vérifie les totaux avec Excel. »
+- Utilise « qui est » pour préciser un nom et « ce qui est » pour commenter l’idée précédente. Par exemple, « Le rapport arrive à 11 h, ce qui est trop tard pour la réunion de 9 h. » N’insère pas ces mots automatiquement à la place du signe.
+- Emploie « parce que » ou « car » pour une cause, « donc » pour une conséquence et « mais » pour une opposition. Si deux événements se suivent sans lien de cause établi, garde leur ordre sans inventer d’explication.
+
+Si la phrase devient lourde, écris deux phrases. Évite les successions de « de plus », « par ailleurs » et « en outre ».
 
 ## Ponctuation et présentation
 
@@ -45,6 +51,7 @@ Pour un texte destiné à Wikipédia en français, limite l’aide à des remarq
 
 ## Adapter la réponse
 
+- Avant de livrer un texte, repère chaque signe `:` et reformule les passages où il introduit un développement, même en fin de paragraphe. Préserve les citations exactes, les horaires, les URL, le code et les formats imposés.
 - Pour un diagnostic, cite les passages concernés, explique brièvement ce qui ralentit la lecture et propose une coupe locale. Signale aussi une formulation à garder si elle a une utilité.
 - Pour une rédaction ou une réécriture, livre directement le texte demandé. Si une donnée indispensable manque, pose une question ciblée.
 - Une tournure ou un choix de ponctuation ne permet pas d’établir qui a écrit un texte. Ne donne aucun score de détection.

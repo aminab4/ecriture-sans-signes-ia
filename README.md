@@ -29,10 +29,12 @@ Colle ensuite ton brouillon à la suite d’une de ces demandes.
 | Ce que je remarque dans un brouillon | Ce que la skill propose |
 | --- | --- |
 | « Ce qui m’intéresse particulièrement dans ce projet, c’est de comprendre pourquoi les clients partent. » | « Dans ce projet, j’aime chercher pourquoi les clients partent. » |
-| Une explication introduite par des deux-points en plein paragraphe | Relier les idées avec un mot courant si le sens le permet. « On a décalé la réunion parce que les chiffres manquaient. » |
+| « Votre offre décrit ce que j’aime faire : repérer une tâche lente ou répétitive et l’automatiser. » | « J’aime repérer les tâches qui prennent du temps ou qui se répètent, puis les automatiser. » |
 | Une suite de « de plus », « par ailleurs » et « en outre » | Relire sans les connecteurs et garder ceux qui changent le sens. |
 | « Ce projet a eu un impact considérable. » | Demander ce qui a changé et pour qui. |
 | « Si les tests passent, on livre vendredi. » | Garder la condition. La livraison reste incertaine. |
+
+Dans un paragraphe, je préfère intégrer l’explication à la phrase. La skill remplace les deux-points explicatifs par des mots courants comme « et », « avec » ou « puis » quand ils conviennent. Elle garde les deux-points dans les horaires, les liens, le code et les citations exactes.
 
 J’ai choisi de coller le point d’interrogation au dernier mot, comme dans « Tu peux vérifier le total? ». C’est une préférence de rédaction. Les [conventions typographiques](https://vitrinelinguistique.oqlf.gouv.qc.ca/22039/la-typographie/espacement/espacement-avant-et-apres-les-signes-de-ponctuation-et-les-symboles) varient. Tu peux demander à la skill de suivre celles de ton équipe.
 
